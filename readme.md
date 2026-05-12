@@ -27,9 +27,3 @@ Após a conclusão do curso/projeto, os estudantes estarão aptos a:
 - Modularizar projetos com maior propriedade
 - Como organizar pensamento lógico e funcional
 - Base para organizar projetos
-
-<!--START_SECTION:footer-->
-
-<br />
-<br />
-</p>
